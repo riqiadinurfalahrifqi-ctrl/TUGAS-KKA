@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ensiklopedia Sepak Bola</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        utama: '#2563eb',
+                        sekunder: '#f59e0b',
+                        gelap: '#1f2937',
+                        terang: '#f8fafc'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            }
+        }
+    </style>
+</head>
+<body class="bg-terang text-gelap font-sans">
+    <!-- Navigasi -->
+    <nav class="bg-utama text-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <i class="fa fa-futbol-o text-2xl mr-2"></i>
+                    <span class="font-bold text-lg">Ensiklopedia Sepak Bola</span>
+                </div>
+                <div class="flex items-center space-x-1 md:space-x-4">
+                    <a href="#home" class="px-3 py-2 rounded-md text-sm font-medium hover:bg-white hover:text-utama transition-colors">Home</a>
+                    <a href="#materi" class="px-3 py-2 rounded-md text-sm font-medium hover:bg-white hover:text-utama transition-colors">Materi</a>
+                    <a href="#animasi" class="px-3 py-2 rounded-md text-sm font-medium hover:bg-white hover:text-utama transition-colors">Video Animasi</a>
+                    <a href="#galeri" class="px-3 py-2 rounded-md text-sm font-medium hover:bg-white hover:text-utama transition-colors">Galeri</a>
+                    <a href="#about" class="px-3 py-2 rounded-md text-sm font-medium hover:bg-white hover:text-utama transition-colors">About</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Halaman Home -->
+    <section id="home" class="pt-16 bg-gradient-to-r dari-utama/10 ke-sekunder/10 min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h1 class="text-[clamp(2rem,5vw,4rem)] font-bold leading-tight text-gelap mb-4">
+                        Pelajari Sepak Bola <br> dengan Cara yang Menyenangkan
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Ensiklopedia digital lengkap berisi materi, gambar, dan video animasi untuk membantu kamu memahami segala hal tentang sepak bola. Cocok untuk pelajar usia 10-15 tahun.
+                    </p>
+                    <a href="#materi" class="bg-utama text-white px-6 py-3 rounded-lg font-medium hover:bg-utama/90 transition-colors shadow-lg hover:shadow-xl">
+                        Mulai Belajar
+                    </a>
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Pemain sepak bola sedang bermain" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Halaman Materi -->
+    <section id="materi" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.5rem,3vw,3rem)] font-bold text-gelap mb-4">Materi Pembelajaran</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Penjelasan lengkap dan mudah dipahami tentang teknik bermain, peraturan permainan, dan posisi pemain dalam sepak bola.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-terang p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-14 h-14 bg-utama/10 text-utama rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa fa-soccer-ball-o text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Teknik Bermain</h3>
+                    <p class="text-gray-600">Pelajari teknik dasar seperti menendang, menghentikan, menggiring, dan melempar bola dengan benar.</p>
+                </div>
+
+                <div class="bg-terang p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-14 h-14 bg-sekunder/10 text-sekunder rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa fa-book text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Peraturan Permainan</h3>
+                    <p class="text-gray-600">Pahami aturan permainan, ukuran lapangan, durasi pertandingan, dan pelanggaran yang ada dalam sepak bola.</p>
+                </div>
+
+                <div class="bg-terang p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-14 h-14 bg-green-500/10 text-green-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa fa-users text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Posisi Pemain</h3>
+                    <p class="text-gray-600">Ketahui tugas dan peran setiap posisi, mulai dari penjaga gawang, bek, gelandang, hingga penyerang.</p>
+                </div>
+            </div>
+
+            <!-- Kuis Singkat -->
+            <div class="mt-16 p-8 rounded-xl bg-terang shadow-lg">
+                <h3 class="text-xl font-bold mb-4 flex items-center">
+                    <i class="fa fa-question-circle mr-2 text-utama"></i> Kuis Singkat
+                </h3>
+                <p class="text-gray-600 mb-4">Uji pemahamanmu dengan menjawab pertanyaan sederhana berikut!</p>
+                <div id="kuis">
+                    <p id="pertanyaan" class="font-medium mb-3">Berapa jumlah pemain dalam satu tim sepak bola yang bermain di lapangan?</p>
+                    <div class="space-y-2 mb-4">
+                        <label class="block"><input type="radio" name="jawaban" value="a" class="mr-2"> 9 Pemain</label>
+                        <label class="block"><input type="radio" name="jawaban" value="b" class="mr-2"> 11 Pemain</label>
+                        <label class="block"><input type="radio" name="jawaban" value="c" class="mr-2"> 12 Pemain</label>
+                    </div>
+                    <button id="cekJawaban" class="bg-utama text-white px-4 py-2 rounded hover:bg-utama/90 transition-colors">Cek Jawaban</button>
+                    <p id="hasilJawaban" class="mt-4 font-medium"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Halaman Video Animasi -->
+    <section id="animasi" class="py-20 bg-terang">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.5rem,3vw,3rem)] font-bold text-gelap mb-4">Video Animasi Pembelajaran</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Lihat gerakan dan teknik bermain sepak bola melalui video animasi agar lebih mudah dipahami dan dipelajari.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div>
+                    <h3 class="text-xl font-bold mb-3">Teknik Menendang Bola</h3>
+                    <p class="text-gray-600 mb-4">
+                        Video animasi ini menunjukkan cara menendang bola yang benar, mulai dari posisi kaki, posisi badan, hingga gerakan akhir. Sangat cocok untuk pemula yang baru belajar sepak bola.
+                    </p>
+                    <p class="text-gray-600">
+                        Menonton cara gerakan dilakukan akan membantu kamu lebih cepat memahami dan bisa mempraktikkannya sendiri.
+                    </p>
+                </div>
+                <div class="rounded-xl overflow-hidden shadow-2xl bg-black">
+                    <video controls class="w-full h-auto">
+                        <source src="https://assets.mixkit.co/videos/preview/mixkit-boy-playing-soccer-and-kicking-the-ball-4682-small.mp4" type="video/mp4">
+                        Browser kamu tidak mendukung pemutaran video.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Halaman Galeri -->
+    <section id="galeri" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.5rem,3vw,3rem)] font-bold text-gelap mb-4">Galeri</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Kumpulan gambar lapangan sepak bola dan alat permainan yang digunakan dalam olahraga sepak bola.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1556056504-5c7696c4c28d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Lapangan sepak bola" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-300">
+                    <div class="p-4 bg-terang">
+                        <h4 class="font-bold">Lapangan Sepak Bola</h4>
+                        <p class="text-sm text-gray-600">Ukuran dan bagian-bagian lapangan</p>
+                    </div>
+                </div>
+
+                <div class="rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Bola sepak" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-300">
+                    <div class="p-4 bg-terang">
+                        <h4 class="font-bold">Bola Sepak Bola</h4>
+                        <p class="text-sm text-gray-600">Alat utama dalam permainan</p>
+                    </div>
+                </div>
+
+                <div class="rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Sepatu dan perlengkapan sepak bola" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-300">
+                    <div class="p-4 bg-terang">
+                        <h4 class="font-bold">Perlengkapan Pemain</h4>
+                        <p class="text-sm text-gray-600">Sepatu, pelindung kaki, dan baju</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Halaman About -->
+    <section id="about" class="py-20 bg-terang">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-[clamp(1.5rem,3vw,3rem)] font-bold text-gelap mb-8">Tentang Pembuat</h2>
+            <div class="bg-white p-8 rounded-xl shadow-lg">
+                <i class="fa fa-user-circle text-6xl text-utama mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">Tim Pengembang</h3>
+                <p class="text-gray-600 mb-4">
+                    Kami adalah tim pelajar yang tertarik dengan olahraga dan teknologi. Website ini kami buat sebagai tugas pembelajaran untuk membantu teman-teman yang ingin belajar sepak bola dengan cara yang lebih menarik dan mudah dipahami.
+                </p>
+                <p class="text-gray-600">
+                    Semoga ensiklopedia digital ini bermanfaat untuk semua orang yang ingin mengenal lebih dalam tentang dunia sepak bola.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gelap text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>Ensiklopedia Sepak Bola &copy; 2026 - Media Pembelajaran PJOK</p>
+            <p class="text-gray-400 text-sm mt-2">Dibuat untuk pelajar usia 10 - 15 tahun</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript untuk Interaksi -->
+    <script>
+        // Fungsi untuk kuis
+        const tombolCek = document.getElementById('cekJawaban');
+        const hasil = document.getElementById('hasilJawaban');
+
+        tombolCek.addEventListener('click', function() {
+            const pilihan = document.querySelector('input[name="jawaban"]:checked');
+            if (!pilihan) {
+                hasil.textContent = "Silakan pilih salah satu jawaban terlebih dahulu!";
+                hasil.className = "mt-4 font-medium text-red-500";
+                return;
+            }
+
+            if (pilihan.value === 'b') {
+                hasil.textContent = "Benar! Setiap tim berisi 11 pemain yang bermain di lapangan.";
+                hasil.className = "mt-4 font-medium text-green-500";
+            } else {
+                hasil.textContent = "Salah, coba lagi ya!";
+                hasil.className = "
